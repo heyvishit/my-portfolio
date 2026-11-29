@@ -14,7 +14,7 @@ function About() {
                     Coffee? Absolutely. It's basically my unofficial operating system. ☕
                 </p>
                 <p className="manrope text-gray-400">
-                    Still learning, still experimenting, still breaking things (and occasionally fixing them).
+                    Still learning, still experimenting, still breaking things (and occasionally fixing them)
                 </p>
                 <div className="flex items-center gap-3 mt-6">
                     <p className="manrope text-gray-400">
