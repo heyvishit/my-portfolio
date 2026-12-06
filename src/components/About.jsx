@@ -18,7 +18,7 @@ function About() {
                 </p>
                 <div className="flex items-center gap-3 mt-6">
                     <p className="manrope text-gray-400">
-                        Feel like connecting?
+                        Feel like connecting? 
                     </p>
 
                     <a
