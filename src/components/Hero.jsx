@@ -93,7 +93,7 @@ function Hero() {
 
       {/* Description */}
       <p className="manrope pt-4 text-gray-400">
-        Passionate Web Developer, ready to turn your vision into a beautiful website your ideas deserve.
+        Passionate Web Developer, ready to turn your vision into a beautiful website your ideas deserves.
       </p>
 
       {/* Buttons */}
